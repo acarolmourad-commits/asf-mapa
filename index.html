@@ -82,8 +82,8 @@ footer{text-align:center;padding:2rem;font-size:.8rem;color:#888}
 <main>
 <div class="card"><h2>📍 Picos do Litoral Norte</h2><p>Toque num pico para abrir no mapa:</p><div id="picos"></div>
 <iframe id="map" style="width:100%;height:300px;border:0;border-radius:12px;margin-top:.6rem" loading="lazy"></iframe></div>
-<div class="card"><p>Detalhes de cada praia no <a href='https://acarolmourad-commits.github.io/asf-praias/'>ASF Praias</a> e condições na <a href='https://acarolmourad-commits.github.io/asf-previsao/'>ASF Previsão</a>.</p></div>
-<div class="card"><h2>🌐 Ecossistema ASF</h2><p>Este app faz parte da constelação ASF — Associação de Surf Feminino. Ganhe XP aqui e veja seu progresso no <a href="https://acarolmourad-commits.github.io/asf-ranking/">ASF Ranking</a>. App principal: <a href="https://acarolmourad-commits.github.io/asf-app/">ASF App</a>.</p></div>
+<div class="card"><p>Detalhes de cada praia no <a href='https://praias.asf.surf/'>ASF Praias</a> e condições na <a href='https://previsao.asf.surf/'>ASF Previsão</a>.</p></div>
+<div class="card"><h2>🌐 Ecossistema ASF</h2><p>Este app faz parte da constelação ASF — Associação de Surf Feminino. Ganhe XP aqui e veja seu progresso no <a href="https://ranking.asf.surf/">ASF Ranking</a>. App principal: <a href="https://asf.surf/">ASF App</a>.</p></div>
 <div class="card"><h2>🌊 Guia dos 14 picos</h2>
 <p><strong>Praia Grande (Ubatuba)</strong> — beach break extenso, ondas para todos os níveis, funciona com swell de S/SE.</p>
 <p><strong>Toninhas (Ubatuba)</strong> — enseada abrigada, ideal para iniciantes e longboard.</p>
@@ -122,11 +122,11 @@ footer{text-align:center;padding:2rem;font-size:.8rem;color:#888}
 <p><strong>Outono/inverno (abril a setembro):</strong> swells de S/SE gerados por frentes frias — temporada clássica do litoral norte, com ondas maiores e vento terral de manhã.</p>
 <p><strong>Verão (dezembro a março):</strong> predominam ondas menores de E/SE (marolinhas), ideais para iniciantes e longboard — praias lotadas, chegue cedo.</p>
 <p><strong>Vento:</strong> o vento NE é comum à tarde e atrapalha; o melhor surf costuma ser no início da manhã, com vento fraco ou terral (W/SW).</p>
-<p style="font-size:.85rem;color:#888">Coordenadas conferidas em setembro de 2026 pela equipe ASF. Condições variam: confira sempre a <a href="https://previsao.asf.surf/">ASF Previsão</a> e a <a href="https://acarolmourad-commits.github.io/asf-seguranca/">ASF Segurança</a> antes de entrar no mar.</p></div>
+<p style="font-size:.85rem;color:#888">Coordenadas conferidas em setembro de 2026 pela equipe ASF. Condições variam: confira sempre a <a href="https://previsao.asf.surf/">ASF Previsão</a> e a <a href="https://seguranca.asf.surf/">ASF Segurança</a> antes de entrar no mar.</p></div>
 <div class="card"><h2>🛟 Segurança e contatos úteis</h2>
 <p>🆘 Emergências no mar: <strong>Bombeiros — 193</strong> · <strong>SAMU — 192</strong>. Na dúvida, procure o posto de guarda-vidas mais próximo antes de entrar na água.</p>
 <p>⚠️ Regra de ouro: verifique a sinalização de corrente de retorno na areia, nunca surfe sozinha(o) e respeite o seu nível. Praia Brava (Caraguá) e Vermelha do Norte exigem experiência com correntes.</p>
-<p>📖 Aprofunde-se na página <a href="https://acarolmourad-commits.github.io/asf-seguranca/">ASF Segurança</a> e, em emergências, use o <a href="https://acarolmourad-commits.github.io/asf-sos/">ASF SOS</a>.</p></div>
+<p>📖 Aprofunde-se na página <a href="https://seguranca.asf.surf/">ASF Segurança</a> e, em emergências, use o <a href="https://sos.asf.surf/">ASF SOS</a>.</p></div>
 <div class="card"><h2>📚 Fontes e referências</h2>
 <p>Previsão oceanográfica: <a href="https://www.marinha.mil.br/chm/" rel="noopener">Centro de Hidrografia da Marinha do Brasil</a> · Previsão meteorológica: <a href="http://sistemas.cptec.inpe.br/" rel="noopener">CPTEC/INPE</a> · Base cartográfica: <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap</a></p></div>
 <section class="faq">
@@ -139,15 +139,15 @@ footer{text-align:center;padding:2rem;font-size:.8rem;color:#888}
 </section>
 </main>
 <div class="xp">⭐ XP: <span id="xp">0</span></div>
-<footer>ASF — Associação de Surf Feminino · Feito com 🌊 e 💜 · <a href="https://acarolmourad-commits.github.io/">hub</a> · <a href="https://acarolmourad-commits.github.io/asf-app/">asf-app</a></footer>
+<footer>ASF — Associação de Surf Feminino · Feito com 🌊 e 💜 · <a href="https://acarolmourad-commits.github.io/">hub</a> · <a href="https://asf.surf/">asf-app</a></footer>
 <script>
 const XP=()=>parseInt(localStorage.getItem('asf_xp')||'0');
 function addXP(n){localStorage.setItem('asf_xp',XP()+n);document.getElementById('xp').textContent=XP();}
 document.getElementById('xp').textContent=XP();
 const P=[['Praia Grande, Ubatuba',-23.437,-45.064],['Toninhas, Ubatuba',-23.453,-45.055],['Maresias',-23.798,-45.556],['Camburi',-23.763,-45.473],['Juquehy',-23.700,-45.404],['Barra do Una',-23.755,-45.410],['Praia Brava, Caraguá',-23.634,-45.422],['Martim de Sá, Caraguá',-23.612,-45.395],['Itamambuca, Ubatuba',-23.416,-44.973],['Praia do Félix, Ubatuba',-23.400,-45.020],['Vermelha do Norte, Ubatuba',-23.464,-45.068],['Baleia, S. Sebastião',-23.772,-45.487],['Boissucanga, S. Sebastião',-23.746,-45.452],['Toque-Toque Grande',-23.826,-45.510]];const el=document.getElementById('picos');el.innerHTML=P.map((p,i)=>`<button style="margin:.2rem;font-size:.85rem" onclick="go(${i})">${p[0]}</button>`).join('');window.go=(i)=>{document.getElementById('map').src=`https://www.openstreetmap.org/export/embed.html?bbox=${P[i][2]-0.03},${P[i][1]-0.02},${P[i][2]+0.03},${P[i][1]+0.02}&layer=mapnik&marker=${P[i][1]},${P[i][2]}`;addXP(2);};go(0);
 </script>
-<footer style="text-align:center;padding:18px 12px;font-size:12px;color:#567;background:transparent">ASF — Associação de Surf Feminino · <a href="https://acarolmourad-commits.github.io/asf-app/privacidade.html" style="color:#00A8CC">Privacidade</a> · <a href="https://acarolmourad-commits.github.io/asf-app/cookies.html" style="color:#00A8CC">Cookies</a> · <a href="https://acarolmourad-commits.github.io/asf-app/termos-de-uso.html" style="color:#00A8CC">Termos</a></footer>
-<div id="asf-netbar" style="background:#0e2439;color:#cfe;text-align:center;padding:10px 12px;font-size:13px;font-family:system-ui,sans-serif">🌐 Parte da <a href="https://acarolmourad-commits.github.io/asf-app/" style="color:#00d4ff;font-weight:700">Rede ASF</a> · <a href="https://acarolmourad-commits.github.io/asf-app/satellites.html" style="color:#f4d03f;font-weight:700">Conheça os 52 apps da constelação →</a></div>
+<footer style="text-align:center;padding:18px 12px;font-size:12px;color:#567;background:transparent">ASF — Associação de Surf Feminino · <a href="https://asf.surf/privacidade.html" style="color:#00A8CC">Privacidade</a> · <a href="https://asf.surf/cookies.html" style="color:#00A8CC">Cookies</a> · <a href="https://asf.surf/termos-de-uso.html" style="color:#00A8CC">Termos</a></footer>
+<div id="asf-netbar" style="background:#0e2439;color:#cfe;text-align:center;padding:10px 12px;font-size:13px;font-family:system-ui,sans-serif">🌐 Parte da <a href="https://asf.surf/" style="color:#00d4ff;font-weight:700">Rede ASF</a> · <a href="https://acarolmourad-commits.github.io/asf-app/satellites.html" style="color:#f4d03f;font-weight:700">Conheça os 52 apps da constelação →</a></div>
 <script src="https://acarolmourad-commits.github.io/asf-app/asf-network.js" defer></script>
 </body>
 </html>
